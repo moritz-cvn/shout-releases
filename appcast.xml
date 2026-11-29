@@ -3,13 +3,13 @@
   <channel>
     <title>Shout</title>
     <item>
-      <title>Shout 1.3.31</title>
-      <pubDate>Sun, 29 Nov 2026 11:44:36 +0000</pubDate>
-      <sparkle:version>51</sparkle:version>
-      <sparkle:shortVersionString>1.3.31</sparkle:shortVersionString>
+      <title>Shout 1.3.32</title>
+      <pubDate>Sun, 29 Nov 2026 13:21:29 +0000</pubDate>
+      <sparkle:version>52</sparkle:version>
+      <sparkle:shortVersionString>1.3.32</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <link>https://github.com/moritz-cvn/shout-releases/releases/tag/v1.3.31</link>
-      <enclosure url="https://github.com/moritz-cvn/shout-releases/releases/download/v1.3.31/Shout-1.3.31.dmg" type="application/octet-stream" sparkle:edSignature="PSyFUMR6BfFkXHNyFx/AKb1nEdPrrv5lE3hxXTBy3orHGYWAJntLYRsyT7KefzXuraKa5EB7mFhS6AXpqMb/Bg==" length="5170906" />
+      <link>https://github.com/moritz-cvn/shout-releases/releases/tag/v1.3.32</link>
+      <enclosure url="https://github.com/moritz-cvn/shout-releases/releases/download/v1.3.32/Shout-1.3.32.dmg" type="application/octet-stream" sparkle:edSignature="xBPu3uS9XKKsT/RtmZS450g0e1I9ouDka5kqrF8wY8hBONBlegb4BZe2/ZP+wpKlXiu5YYRrOa1ZzYFU8MTOAA==" length="5164595" />
     </item>
   </channel>
 </rss>
